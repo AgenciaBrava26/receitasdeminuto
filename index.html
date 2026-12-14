@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chef Gi Souza · Mídia kit · Brava</title>
+<meta name="description" content="Mídia kit da Chef Gi Souza (Receitas de Minuto): campeã do MasterChef Creators, chef Le Cordon Bleu e 1,07 milhão de inscritos no YouTube. Agenciada pela Brava.">
+<meta property="og:title" content="Chef Gi Souza · Receitas de Minuto · Mídia kit">
+<meta property="og:description" content="Campeã do MasterChef Creators. 1,07 milhão de inscritos no YouTube e 101 milhões de visualizações.">
+<meta property="og:image" content="https://receitasdeminuto.agbrava.com/gi_2.webp">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff7ea;--ink:#1a1512;--tom:#e5452b;--teal:#0f8a8c;--mos:#ffc83d;--card:#ffffff;--line:rgba(26,21,18,.14);--dark:#1a1512}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:66px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:.95;margin:0}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--tom);margin:0 0 10px}
+.tela{min-height:calc(100svh - 62px);display:flex;align-items:center}
+.tela>.wrap{width:100%;padding-top:clamp(22px,4vh,48px);padding-bottom:clamp(22px,4vh,48px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.cheio{background:var(--tom);color:#fff}
+.btn.linha{border:2px solid var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,247,234,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:16px}
+.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:22px;text-decoration:none;letter-spacing:.02em}
+.logo i{font-style:normal;color:var(--tom)}
+.top nav{display:flex;gap:22px;font-size:15px;font-weight:500}
+.top nav a{text-decoration:none}
+.top nav a:hover{color:var(--tom)}
+@media(max-width:820px){.top nav{display:none}}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:44px;align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.trofeu{display:inline-flex;align-items:center;gap:8px;background:var(--dark);color:var(--mos);font-weight:700;font-size:14px;padding:8px 14px;border-radius:8px;margin-bottom:clamp(10px,2vh,18px)}
+.hero h1{font-size:clamp(52px,min(9vw,12vh),118px)}
+.hero h1 span{color:var(--tom);display:block}
+.hero .sub{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:clamp(20px,2.2vw,26px);color:var(--teal);margin:12px 0 0}
+.hero .lead{font-size:clamp(17px,2.6vh,19px);max-width:540px;margin:clamp(10px,2vh,16px) 0 clamp(16px,3vh,24px)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px}
+.foto-hero{position:relative;width:min(100%,480px,calc(100svh - 150px));justify-self:center}
+.foto-hero img{border-radius:28px;aspect-ratio:1;object-fit:cover;object-position:center 0%;width:100%;box-shadow:0 30px 60px rgba(26,21,18,.2)}
+.selo{position:absolute;background:var(--mos);border-radius:18px;padding:12px 16px;font-weight:700;line-height:1.1;box-shadow:0 14px 30px rgba(26,21,18,.2)}
+.selo b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:40px;font-weight:800}
+.selo.a{left:-28px;top:10%;transform:rotate(-5deg)}
+.selo.b{right:-20px;bottom:9%;background:var(--teal);color:#fff;transform:rotate(4deg)}
+@media(max-width:520px){.selo.a{left:-6px}.selo.b{right:-6px}}
+
+/* nichos */
+.nichos{background:var(--dark);color:#fff}
+.n-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:clamp(14px,2.6vh,26px)}
+@media(max-width:860px){.n-top{grid-template-columns:minmax(0,1fr);gap:10px}}
+.nichos .kicker{color:var(--mos)}
+.nichos h2{font-size:clamp(36px,min(5vw,7.5vh),66px)}
+.nichos h2 em{font-style:normal;color:var(--mos)}
+.n-top p{margin:0;font-size:17px;font-weight:500}
+.portas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:960px){.portas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.portas{grid-template-columns:minmax(0,1fr)}}
+.porta{background:#2a231e;border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:clamp(13px,2vh,20px) 17px;transition:transform .25s,border-color .25s}
+.porta:hover{transform:translateY(-3px);border-color:var(--c)}
+.porta .ic{font-size:24px;line-height:1}
+.porta h3{font-size:clamp(20px,3vh,25px);color:var(--c);margin:8px 0 6px}
+.porta p{margin:0 0 10px;font-size:14.5px;line-height:1.4}
+.porta ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:5px}
+.porta li{font-size:12.5px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:3px 9px}
+.porta li:first-child{border:0;padding-left:0;font-weight:700;letter-spacing:.05em;text-transform:uppercase;font-size:11.5px;align-self:center;color:var(--c)}
+.porta.foto{position:relative;padding:0;overflow:hidden;border:0;min-height:220px}
+.porta.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.porta.foto span{position:absolute;left:12px;right:12px;bottom:12px;background:var(--mos);color:var(--ink);font-weight:700;border-radius:10px;padding:7px 10px;font-size:13px;line-height:1.25}
+@media(max-height:620px) and (min-width:961px){.porta h3{font-size:19px}.porta p{font-size:13px!important}.n-top{margin-bottom:10px}}
+@media(max-height:700px) and (min-width:961px){.porta{padding:10px 14px}.porta .ic{font-size:19px}.porta h3{margin:5px 0 4px}.porta p{font-size:13.5px;margin-bottom:6px}.porta li{padding:2px 8px}.n-top p{font-size:15.5px}.portas{gap:10px}.nichos h2{font-size:44px}.tela>.wrap{padding-top:14px;padding-bottom:14px}}
+
+/* números */
+.numeros{background:var(--mos)}
+.numeros .kicker{color:var(--ink)}
+.num-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center}
+@media(max-width:860px){.num-grid{grid-template-columns:minmax(0,1fr);gap:30px}}
+.numeros h2{font-size:clamp(40px,min(5.6vw,8vh),78px);margin-bottom:22px}
+.numeros h2 em{font-style:normal;color:var(--tom)}
+.yt{background:var(--dark);color:#fff;border-radius:26px;padding:clamp(22px,4vh,34px);position:relative;overflow:hidden}
+.yt .play{width:54px;height:38px;border-radius:10px;background:#ff0000;display:grid;place-items:center;margin-bottom:14px}
+.yt .play::after{content:"";border-left:14px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:3px}
+.yt b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(64px,min(9vw,13vh),120px);line-height:.9;color:var(--mos)}
+.yt p{margin:8px 0 0;font-size:18px;font-weight:500}
+.yt a{display:inline-block;margin-top:16px;font-weight:700;color:var(--mos)}
+.lin{border-top:2px solid rgba(26,21,18,.25);padding:13px 0;display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:20px;align-items:center}
+.lin b{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(38px,min(4.4vw,6.4vh),60px);line-height:1}
+.lin p{margin:0;font-size:16.5px}
+.lin p strong{display:block;font-size:18px}
+.nota{margin:12px 0 0;font-size:13.5px}
+@media(max-width:600px){.lin{grid-template-columns:minmax(0,1fr);gap:4px}}
+
+/* conteúdo */
+.conteudo h2{font-size:clamp(38px,min(5.4vw,7.5vh),70px);margin-bottom:8px}
+.conteudo .sub{margin:0 0 clamp(16px,3vh,28px);font-size:17px}
+.videos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:960px){.videos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.videos{grid-template-columns:minmax(0,1fr)}}
+.video{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.video:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(26,21,18,.14)}
+.video .th{position:relative;aspect-ratio:16/9;background:#ddd}
+.video .th img{width:100%;height:100%;object-fit:cover}
+.video .th i{position:absolute;inset:0;margin:auto;width:52px;height:36px;border-radius:10px;background:#ff0000;display:grid;place-items:center}
+.video .th i::after{content:"";border-left:13px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
+.video .tx{padding:14px 16px 16px}
+.video .tx b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:24px;color:var(--tom)}
+.video .tx span{font-size:15px;line-height:1.35;display:block;margin-top:4px}
+.mais{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+
+/* marcas */
+.marcas{background:var(--dark);color:#fff}
+.marcas .kicker{color:var(--mos)}
+.m-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:22px}
+@media(max-width:860px){.m-top{grid-template-columns:minmax(0,1fr);gap:10px}}
+.marcas h2{font-size:clamp(34px,min(4.8vw,7vh),64px)}
+.marcas h2 em{font-style:normal;color:var(--mos)}
+.m-top p{margin:0;font-size:clamp(17px,1.6vw,20px);font-weight:500}
+.m-top p strong{color:var(--mos)}
+.mgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:960px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+.mg{background:#2a231e;border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 18px}
+.mg h3{font-family:"DM Sans",sans-serif;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--c);margin:0 0 10px}
+.mg ul{list-style:none;margin:0;padding:0}
+.mg li{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(19px,min(2vw,3.3vh),25px);line-height:1.2}
+
+/* formatos */
+.formatos h2{font-size:clamp(38px,min(5.4vw,7.5vh),70px);margin-bottom:clamp(16px,3vh,30px)}
+.fmt{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.fmt div{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.fmt div:nth-child(n+4){grid-column:span 3}
+@media(max-width:860px){.fmt{grid-template-columns:minmax(0,1fr)}.fmt div,.fmt div:nth-child(n+4){grid-column:auto}}
+.fmt h3{font-size:24px;margin-bottom:8px;color:var(--c)}
+.fmt p{margin:0;font-size:16.5px}
+
+/* contato */
+.contato{background:var(--tom);color:#fff}
+.contato .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:44px;align-items:center}
+@media(max-width:860px){.contato .wrap{grid-template-columns:minmax(0,1fr)}}
+.contato .kicker{color:var(--mos)}
+.contato h2{font-size:clamp(44px,min(6vw,9vh),84px);margin-bottom:18px}
+.contato p{margin:0 0 24px;font-size:18px}
+.contato .cta{display:flex;flex-wrap:wrap;gap:10px}
+.contato .btn.cheio{background:var(--mos);color:var(--ink)}
+.contato .btn.linha{border-color:#fff;color:#fff}
+.contato img{border-radius:26px;aspect-ratio:4/5;object-fit:cover;width:100%;max-height:calc(100svh - 140px);object-position:center 0%}
+.contato .dados{margin-top:20px;font-size:15px}
+footer{background:var(--dark);color:#fff;padding:22px 0;font-size:14px}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#topo">BRAVA<i>.</i></a>
+  <nav aria-label="Seções"><a href="#nichos">Nichos</a><a href="#numeros">Números</a><a href="#conteudo">Conteúdo</a><a href="#marcas">Marcas</a><a href="#formatos">Formatos</a><a href="#contato">Contato</a></nav>
+  <a class="btn cheio" href="https://wa.me/5521994794790?text=Ol%C3%A1!%20Quero%20uma%20proposta%20com%20a%20Chef%20Gi%20Souza." target="_blank" rel="noopener" style="min-height:40px;padding:0 16px">Quero a Gi</a>
+</div></header>
+
+<section class="hero tela" id="topo"><div class="wrap">
+  <div>
+    <div class="trofeu">🏆 Campeã do MasterChef Creators</div>
+    <h1>Chef Gi<span>Souza</span></h1>
+    <p class="sub">Receitas de Minuto · chef Le Cordon Bleu</p>
+    <p class="lead">Há mais de 15 anos ensinando o Brasil a cozinhar: receitas práticas, econômicas e gostosas, com a técnica de quem é chef de verdade.</p>
+    <div class="cta">
+      <a class="btn cheio" href="https://www.youtube.com/@receitasdeminuto" target="_blank" rel="noopener">YouTube · Receitas de Minuto ↗</a>
+      <a class="btn linha" href="https://www.instagram.com/receitasdeminuto/" target="_blank" rel="noopener">Instagram ↗</a>
+    </div>
+  </div>
+  <div class="foto-hero">
+    <img src="gi_2.webp" alt="Chef Gi Souza de dólmã branco, sorrindo e apontando">
+    <div class="selo a"><b>1,07 mi</b>inscritos no YouTube</div>
+    <div class="selo b"><b>101 mi</b>visualizações</div>
+  </div>
+</div></section>
+
+<section class="nichos tela" id="nichos"><div class="wrap">
+  <div class="n-top">
+    <div><p class="kicker">O universo da Gi</p><h2>Uma cozinha. <em>Muitas portas.</em></h2></div>
+    <p>Comida é o território da Gi, e dentro dele cabem vários públicos. Sua marca entra pela porta que conversa com quem você quer alcançar.</p>
+  </div>
+  <div class="portas">
+    <div class="porta" style="--c:var(--mos)"><div class="ic">🛒</div><h3>Receita econômica</h3><p>Pratos que cabem no bolso, como a ceia de Natal com R$ 60.</p><ul><li>Combina com</li><li>Supermercados</li><li>Atacarejo</li><li>Mercearia</li></ul></div>
+    <div class="porta" style="--c:#ff8a6b"><div class="ic">🎄</div><h3>Datas do ano</h3><p>Natal, Páscoa, festa junina e verão: o calendário inteiro vira receita.</p><ul><li>Combina com</li><li>Chocolates</li><li>Bebidas</li><li>Sazonais</li></ul></div>
+    <div class="porta" style="--c:#5fd3d5"><div class="ic">👩‍🍳</div><h3>Técnica de chef</h3><p>Formação Le Cordon Bleu: explica o porquê de cada passo, sem complicar.</p><ul><li>Combina com</li><li>Ingredientes</li><li>Utensílios</li><li>Cursos</li></ul></div>
+    <div class="porta foto"><img src="gi_3.webp" alt="Chef Gi Souza comemorando a vitória no MasterChef Creators" loading="lazy"><span>Campeã do MasterChef Creators, no YouTube</span></div>
+    <div class="porta" style="--c:#5fd3d5"><div class="ic">🔌</div><h3>Cozinha prática</h3><p>Eletroportáteis e utensílios usados de verdade, na receita do dia a dia.</p><ul><li>Combina com</li><li>Eletroportáteis</li><li>Panelas</li><li>Varejo</li></ul></div>
+    <div class="porta" style="--c:var(--mos)"><div class="ic">🥟</div><h3>Cozinha do mundo</h3><p>Guioza, massas, pratos de viagem: sabores de fora feitos em casa.</p><ul><li>Combina com</li><li>Importados</li><li>Turismo</li><li>Restaurantes</li></ul></div>
+    <div class="porta" style="--c:#ff8a6b"><div class="ic">🍰</div><h3>Doces e sobremesas</h3><p>Tortas, picolés caseiros e sobremesas rápidas que viram campeãs de views.</p><ul><li>Combina com</li><li>Laticínios</li><li>Confeitaria</li><li>Chocolates</li></ul></div>
+    <div class="porta" style="--c:var(--mos)"><div class="ic">🏠</div><h3>Casa e família</h3><p>Comida de todo dia, com dicas de organização e limpeza.</p><ul><li>Combina com</li><li>Limpeza</li><li>Casa</li><li>Utilidades</li></ul></div>
+  </div>
+</div></section>
+
+<section class="numeros tela" id="numeros"><div class="wrap num-grid">
+  <div class="yt">
+    <div class="play"></div>
+    <b>1,07 mi</b>
+    <p>inscritos no canal Receitas de Minuto, no ar desde 2010.</p>
+    <a href="https://www.youtube.com/@receitasdeminuto" target="_blank" rel="noopener">Ver o canal ↗</a>
+  </div>
+  <div>
+    <p class="kicker">Números</p>
+    <h2>Uma audiência que <em>cozinha junto.</em></h2>
+    <div class="lin"><b>101 mi</b><p><strong>Visualizações no YouTube</strong>Receitas que o público assiste, salva e faz em casa.</p></div>
+    <div class="lin"><b>1.900</b><p><strong>Vídeos publicados</strong>Um acervo enorme que continua sendo encontrado na busca.</p></div>
+    <div class="lin"><b>198 mil</b><p><strong>Seguidores no Instagram</strong>Receitas rápidas em Reels, com a Gi na cozinha.</p></div>
+    <p class="nota">Dados públicos de outubro a dezembro de 2026. Alcance, público e cidades: relatório completo sob pedido.</p>
+  </div>
+</div></section>
+
+<section class="conteudo tela" id="conteudo"><div class="wrap">
+  <p class="kicker">Conteúdo</p>
+  <h2>Receitas que o Brasil faz em casa.</h2>
+  <p class="sub">Clique e veja direto no YouTube.</p>
+  <div class="videos">
+    <a class="video" href="https://www.youtube.com/watch?v=KTMxlTYDENI" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/KTMxlTYDENI/hqdefault.jpg" alt="" loading="lazy"><i></i></div><div class="tx"><b>118 mil views</b><span>Ceia de Natal completa com só R$ 60</span></div></a>
+    <a class="video" href="https://www.youtube.com/watch?v=Y88u9OY83is" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/Y88u9OY83is/hqdefault.jpg" alt="" loading="lazy"><i></i></div><div class="tx"><b>84 mil views</b><span>3 picolés caseiros para economizar</span></div></a>
+    <a class="video" href="https://www.youtube.com/watch?v=yjxTWvOzz1E" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/yjxTWvOzz1E/hqdefault.jpg" alt="" loading="lazy"><i></i></div><div class="tx"><b>65 mil views</b><span>Guioza sem erro, passo a passo</span></div></a>
+    <a class="video" href="https://www.youtube.com/watch?v=KDlLzgMWyXk" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/KDlLzgMWyXk/hqdefault.jpg" alt="" loading="lazy"><i></i></div><div class="tx"><b>45 mil views</b><span>Torta holandesa cremosa e crocante</span></div></a>
+  </div>
+  <div class="mais">
+    <a class="btn linha" href="https://www.instagram.com/reel/De1uNaCB52f/" target="_blank" rel="noopener">Reels mais visto no Instagram · 46 mil ↗</a>
+  </div>
+</div></section>
+
+<section class="marcas tela" id="marcas"><div class="wrap">
+  <div class="m-top">
+    <div><p class="kicker">Já trabalhou com</p><h2>Marcas que já passaram <em>pela cozinha da Gi.</em></h2></div>
+    <p>De <strong>ingredientes</strong> a <strong>eletroportáteis</strong>, de <strong>limpeza</strong> a <strong>turismo</strong>: marcas que já estiveram com a Gi em receitas, conteúdos e eventos.</p>
+  </div>
+  <div class="mgrid">
+    <div class="mg" style="--c:var(--mos)"><h3>Alimentos</h3><ul><li>Hellmann's</li><li>Yoki</li><li>Maizena</li><li>Adria</li><li>Castelo Alimentos</li><li>La Pastina</li></ul></div>
+    <div class="mg" style="--c:#ff8a6b"><h3>Bebidas e doces</h3><ul><li>Cerveja Petra</li><li>Fabbri 1905</li></ul></div>
+    <div class="mg" style="--c:#5fd3d5"><h3>Casa e cozinha</h3><ul><li>Black+Decker</li><li>Cif</li></ul></div>
+    <div class="mg" style="--c:var(--mos)"><h3>TV, turismo e mais</h3><ul><li>MasterChef · Band</li><li>LATAM</li><li>Chilli Beans</li><li>Uniasselvi</li></ul></div>
+  </div>
+</div></section>
+
+<section class="formatos tela" id="formatos"><div class="wrap">
+  <p class="kicker">Como sua marca entra</p>
+  <h2>Formatos de parceria.</h2>
+  <div class="fmt">
+    <div style="--c:var(--tom)"><h3>Vídeo no YouTube</h3><p>A marca dentro da receita, num vídeo que segue sendo encontrado na busca por meses.</p></div>
+    <div style="--c:var(--teal)"><h3>Reels de receita</h3><p>Receita rápida com o produto em destaque, do ingrediente ao prato pronto.</p></div>
+    <div style="--c:var(--tom)"><h3>Datas e sazonais</h3><p>Natal, Páscoa e festa junina com receita exclusiva para a sua marca.</p></div>
+    <div style="--c:var(--teal)"><h3>Conteúdo para a marca</h3><p>Receitas criadas e gravadas pela chef para os canais da própria marca.</p></div>
+    <div style="--c:var(--tom)"><h3>Eventos e aulas-show</h3><p>Presença, demonstrações ao vivo e cozinha-show com técnica de chef.</p></div>
+  </div>
+</div></section>
+
+<section class="contato tela" id="contato"><div class="wrap">
+  <div>
+    <p class="kicker">Vamos cozinhar juntos</p>
+    <h2>Sua marca na cozinha da Gi.</h2>
+    <p>A Chef Gi Souza é agenciada pela Brava. Fale com a gente para receber uma proposta sob medida para a sua campanha.</p>
+    <div class="cta">
+      <a class="btn cheio" href="https://wa.me/5521994794790?text=Ol%C3%A1!%20Quero%20uma%20proposta%20com%20a%20Chef%20Gi%20Souza." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      <a class="btn linha" href="mailto:contato@agbrava.com">contato@agbrava.com</a>
+    </div>
+    <p class="dados">WhatsApp da Brava: +55 21 99479-4790</p>
+  </div>
+  <img src="gi_1.webp" alt="Chef Gi Souza provando arroz com uma colher de pau, sorrindo" loading="lazy">
+</div></section>
+<footer><div class="wrap">Chef Gi Souza · Casting Brava · <a href="https://casting.agbrava.com/">Conheça o casting completo</a></div></footer>
+</body>
+</html>
