@@ -7,7 +7,7 @@
 <meta name="description" content="Mídia kit da Chef Gi Souza (Receitas de Minuto): campeã do MasterChef Creators, chef Le Cordon Bleu e 1,07 milhão de inscritos no YouTube. Agenciada pela Brava.">
 <meta property="og:title" content="Chef Gi Souza · Receitas de Minuto · Mídia kit">
 <meta property="og:description" content="Campeã do MasterChef Creators e chef Le Cordon Bleu. 1,07 milhão de inscritos no YouTube.">
-<meta property="og:image" content="https://receitasdeminuto.agbrava.com/masterchef.webp">
+<meta property="og:image" content="https://receitasdeminuto.agbrava.com/gi-cozinha.webp">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Caveat+Brush&family=DM+Sans:opsz,wght@9..40,400..800&display=swap" rel="stylesheet">
@@ -62,7 +62,7 @@ h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:.
 .hero .cta .a{background:var(--sol);color:var(--plum)}
 .hero .cta .b{border:2px solid #fff}
 .trofeu{position:relative;justify-self:center;width:min(100%,430px,calc((100svh - 130px)*.75))}
-.trofeu img{border-radius:20px;aspect-ratio:3/4;object-fit:cover;width:100%;transform:rotate(2deg);box-shadow:0 30px 70px rgba(0,0,0,.45);border:8px solid #fff}
+.trofeu img{border-radius:20px;aspect-ratio:3/4;object-fit:cover;object-position:center 30%;width:100%;transform:rotate(2deg);box-shadow:0 30px 70px rgba(0,0,0,.45);border:8px solid #fff}
 .trofeu .nota{position:absolute;left:-34px;bottom:8%;background:var(--sol);color:var(--plum);font-size:26px;line-height:1.05;padding:12px 16px;border-radius:6px;transform:rotate(-6deg);box-shadow:0 12px 26px rgba(0,0,0,.35);max-width:230px}
 @media(max-width:520px){.trofeu .nota{left:-6px}}
 </style>
@@ -79,29 +79,33 @@ h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:.
     </div>
   </div>
   <div class="trofeu">
-    <img src="masterchef.webp" alt="Chef Gi Souza erguendo o troféu de campeã do MasterChef Creators">
+    <img src="gi-campea.webp" alt="Chef Gi Souza erguendo o troféu de campeã do MasterChef Creators">
     <div class="nota mao">1ª campeã da história do MasterChef Creators</div>
   </div>
 </div></section>
 
 <style>
-.traj h2{font-size:clamp(40px,min(5.6vw,8vh),76px);max-width:840px;color:var(--plum)}
+.traj .wrap{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:40px;align-items:center}
+@media(max-width:860px){.traj .wrap{grid-template-columns:minmax(0,1fr)}}
+.diploma{position:relative}
+.diploma img{width:100%;border-radius:16px;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;max-height:calc(100svh - 120px);border:8px solid #fff;box-shadow:0 20px 50px rgba(42,15,36,.25);transform:rotate(-2deg)}
+.diploma span{position:absolute;right:-18px;bottom:10%;background:var(--sol);color:var(--plum);font-size:22px;line-height:1.05;padding:10px 14px;border-radius:6px;transform:rotate(4deg);max-width:200px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.traj h2{font-size:clamp(36px,min(4.6vw,7vh),66px);color:var(--plum)}
 .traj h2 .mao{color:var(--tom);font-size:.8em}
-.linha-tempo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:clamp(26px,5vh,48px) 0 clamp(18px,3.4vh,32px);border-top:3px solid var(--plum)}
-@media(max-width:860px){.linha-tempo{grid-template-columns:minmax(0,1fr);border-top:0;border-left:3px solid var(--plum)}}
-.marco{position:relative;padding:24px 18px 0 0}
-@media(max-width:860px){.marco{padding:0 0 18px 22px}}
-.marco::before{content:"";position:absolute;top:-11px;left:0;width:18px;height:18px;border-radius:50%;background:var(--c);border:3px solid var(--plum)}
-@media(max-width:860px){.marco::before{top:2px;left:-11px}}
-.marco b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(30px,min(3.4vw,5.2vh),46px);line-height:1;color:var(--plum)}
-.marco h3{margin:6px 0 4px;font-size:18px}
-.marco p{margin:0;font-size:15.5px}
+.linha-tempo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2.4vh,22px) 24px;margin:clamp(18px,3.4vh,32px) 0 clamp(16px,3vh,28px)}
+@media(max-width:520px){.linha-tempo{grid-template-columns:minmax(0,1fr)}}
+.marco{position:relative;padding-left:16px;border-left:5px solid var(--c)}
+.marco b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(26px,min(3vw,4.6vh),40px);line-height:1;color:var(--plum)}
+.marco h3{margin:4px 0 2px;font-size:17px}
+.marco p{margin:0;font-size:15px;line-height:1.4}
 .midia{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
 .midia>span{font-weight:800;font-size:14px;letter-spacing:.05em;text-transform:uppercase;margin-right:4px}
-.midia a{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--linha);border-radius:999px;padding:8px 14px;font-weight:600;font-size:15px;text-decoration:none}
+.midia a{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--linha);border-radius:999px;padding:7px 13px;font-weight:600;font-size:14.5px;text-decoration:none}
 .midia a:hover{border-color:var(--plum)}
 </style>
 <section class="traj tela" id="trajetoria"><div class="wrap">
+  <div class="diploma"><img src="gi-cordonbleu.webp" alt="Chef Gi Souza de dólmã Le Cordon Bleu, diante do diploma da escola na parede da cozinha" loading="lazy"><span class="mao">diploma Le Cordon Bleu na parede</span></div>
+  <div>
   <span class="etq">Quem é a Gi</span>
   <h2>Uma chef de verdade, <span class="mao">com a cara do Brasil.</span></h2>
   <div class="linha-tempo">
@@ -114,6 +118,7 @@ h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:.
     <a href="https://www.band.com.br/entretenimento/realities/masterchef/gi-souza-do-receitas-de-minuto-e-campea-do-masterchef-creators" target="_blank" rel="noopener">Band · Campeã do MasterChef Creators ↗</a>
     <a href="https://business.google.com/br/think/search-and-video/masterchef-creators-brasil/" target="_blank" rel="noopener">Think with Google · o case do programa ↗</a>
     <a href="https://www.band.com.br/entretenimento/masterchef/noticias/gi-souza-diz-que-criou-fake-news-para-esconder-vitoria-no-masterchef-202606051716" target="_blank" rel="noopener">Band · os bastidores da vitória ↗</a>
+  </div>
   </div>
 </div></section>
 
@@ -272,7 +277,7 @@ h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:.
 .contato .cta{display:flex;flex-wrap:wrap;gap:10px}
 .contato .a{background:var(--sol);color:var(--plum)}
 .contato .b{border:2px solid #fff}
-.contato img{border-radius:20px;aspect-ratio:1;object-fit:cover;width:100%;max-height:calc(100svh - 150px);border:8px solid #fff;transform:rotate(-2deg)}
+.contato img{border-radius:20px;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;width:100%;max-height:calc(100svh - 150px);border:8px solid #fff;transform:rotate(-2deg)}
 .contato .dados{margin-top:18px;font-size:15px}
 footer{background:var(--plum);color:#fff;padding:22px 0;font-size:14px}
 </style>
@@ -287,7 +292,7 @@ footer{background:var(--plum);color:#fff;padding:22px 0;font-size:14px}
     </div>
     <p class="dados">WhatsApp da Brava: +55 21 99479-4790</p>
   </div>
-  <img src="gi_2.webp" alt="Chef Gi Souza de dólmã branco, sorrindo e apontando" loading="lazy">
+  <img src="gi-cozinha.webp" alt="Chef Gi Souza de dólmã, braços cruzados, com o troféu do MasterChef e a placa do YouTube ao fundo" loading="lazy">
 </div></section>
 <footer><div class="wrap">Chef Gi Souza · Casting Brava · <a href="https://casting.agbrava.com/">Conheça o casting completo</a></div></footer>
 </body>
